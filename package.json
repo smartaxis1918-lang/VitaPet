@@ -1,0 +1,45 @@
+{
+  "name": "VitaPet",
+  "version": "1.0.0",
+  "description": "A mobile application for generating QR codes with medical and contact information for pets.",
+  "main": "src/App.tsx",
+  "scripts": {
+    "start": "react-native start",
+    "android": "react-native run-android",
+    "ios": "react-native run-ios",
+    "web": "react-scripts start",
+    "test": "jest",
+    "eject": "react-scripts eject"
+  },
+  "dependencies": {
+    "react": "17.0.2",
+    "react-native": "0.66.0",
+    "react-navigation": "^4.4.4",
+    "react-native-async-storage/async-storage": "^1.15.0",
+    "react-native-qrcode-svg": "^6.1.1",
+    "i18next": "^21.6.3",
+    "react-i18next": "^11.15.3"
+  },
+  "devDependencies": {
+    "typescript": "^4.4.4",
+    "jest": "^27.0.6",
+    "react-test-renderer": "17.0.2"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/VitaPet.git"
+  },
+  "keywords": [
+    "react-native",
+    "qr-code",
+    "pets",
+    "medical",
+    "information"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/yourusername/VitaPet/issues"
+  },
+  "homepage": "https://github.com/yourusername/VitaPet#readme"
+}
